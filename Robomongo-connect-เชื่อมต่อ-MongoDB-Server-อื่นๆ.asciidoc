@@ -1,2 +1,2 @@
-
+image::http://a.lnwpic.com/_/a.lnwpic.com/_raw/wk/j5/39.png[server]
 การเชื่อมต่อ จากเครื่อง Client ไปยัง Server โดยใช้โปรแกรม Robomongo (v. ที่ไช้ในตัวอย่างนี้เป็น v. 0.9.-RC9 )
