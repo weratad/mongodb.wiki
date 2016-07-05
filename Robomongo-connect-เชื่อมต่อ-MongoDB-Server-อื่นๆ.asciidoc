@@ -5,7 +5,7 @@ image::http://www.siamhttp.com/site/img/article/mongodb.png[afe]
 กระบวรการเชื่อมต่อ
 1. ใช้ SSH เผื่่อ login เข้าไปในเครื่องให้ได้
 2. ทำการ connect ไปยัง port mongodb แล้วเชื่อมต่อ
-
+----
 
 image::https://lh3.googleusercontent.com/thz3HiGneWEGKpjAxSxGmu7CvIDz6fXC87YtRaZ6b7TcDW4xuUq43S29W0JHWPNvN3zZY2WRtA83xrkifJR1HWlw5snDgecpkPGKz9qS-DOdhbtdQ9pPZtZrC2WIGSwFVrQzkq-NlRUA7nt3I2gO1GGZSkbVIG3ovDg0GhDBrEUBTIt_-agSMd9jau-XEozavx77IoXmR7R_LsagVKWw-qB4hcPpR6z1WWlC1kBo1NJc2nosR-CTIbi6GpfXprKNfhuPSFkCzOFW28WLH8Pe_UiUN7hSvmKfFUazwCOVsJWV9YNPgZgc8WQ5VVH4NPxzq6aFxQPjdGMWgFSYGK8zvIxNGt9xen7WUhXTuGTRuIPC2d3wDJ_VRRv1SkY6QhmlDbRydYcZnOyVP7-Ti_0wARZBLsmKi17gWjxUmmyEZ5gSGT5c8agc4MNSd07M-c_wCzYt4AgKjwMlWalm8llG5R1j5eAEm3j2RdP9BgxUa34fGzQyFnSAnVzne9z_Y0qT6zicN3exImchrk5eulcBjG3vVov2iC0NmvG6G5f1zel1TFX5Zh9UDR7ItJoMOtPBlfnde0jH_5emaA4P3G8PpbkXaGoM5jE=w500-h325-no[afef]
 
